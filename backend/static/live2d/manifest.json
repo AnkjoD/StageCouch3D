@@ -1,0 +1,113 @@
+[
+  {
+    "key": "oblivionis",
+    "name": "Sakiko Togawa",
+    "stage_name": "Oblivionis",
+    "role": "Chủ tịch Hội đồng",
+    "color": "#60a5fa",
+    "model_url": "/static/live2d/oblivionis/model.json",
+    "available_motions": [
+      "idle",
+      "maskon_idle",
+      "smile",
+      "maskon_smile",
+      "serious",
+      "maskon_serious",
+      "angry",
+      "maskon_angry",
+      "sad",
+      "surprised",
+      "bow",
+      "maskoff"
+    ],
+    "has_mask_motions": true
+  },
+  {
+    "key": "doloris",
+    "name": "Uika Misumi",
+    "stage_name": "Doloris",
+    "role": "Phản biện Nội dung",
+    "color": "#facc15",
+    "model_url": "/static/live2d/doloris/model.json",
+    "available_motions": [
+      "idle",
+      "maskon_idle",
+      "smile",
+      "maskon_smile",
+      "serious",
+      "maskon_serious",
+      "angry",
+      "maskon_angry",
+      "sad",
+      "surprised",
+      "bow",
+      "maskoff"
+    ],
+    "has_mask_motions": true
+  },
+  {
+    "key": "mortis",
+    "name": "Mutsumi Wakaba",
+    "stage_name": "Mortis",
+    "role": "Phản biện Kỹ thuật",
+    "color": "#4ade80",
+    "model_url": "/static/live2d/mortis/model.json",
+    "available_motions": [
+      "idle",
+      "maskon_idle",
+      "smile",
+      "maskon_smile",
+      "angry",
+      "maskon_angry",
+      "sad",
+      "surprised",
+      "bow"
+    ],
+    "has_mask_motions": true
+  },
+  {
+    "key": "timoris",
+    "name": "Umiri Yahata",
+    "stage_name": "Timoris",
+    "role": "Ủy viên Logic",
+    "color": "#c084fc",
+    "model_url": "/static/live2d/timoris/model.json",
+    "available_motions": [
+      "idle",
+      "maskon_idle",
+      "smile",
+      "maskon_smile",
+      "serious",
+      "maskon_serious",
+      "angry",
+      "maskon_angry",
+      "sad",
+      "surprised",
+      "bow"
+    ],
+    "has_mask_motions": true
+  },
+  {
+    "key": "amoris",
+    "name": "Nyamu Yutenji",
+    "stage_name": "Amoris",
+    "role": "Giám khảo Doanh nghiệp",
+    "color": "#f472b6",
+    "model_url": "/static/live2d/amoris/model.json",
+    "available_motions": [
+      "idle",
+      "maskon_idle",
+      "smile",
+      "maskon_smile",
+      "serious",
+      "maskon_serious",
+      "angry",
+      "maskon_angry",
+      "sad",
+      "surprised",
+      "bow",
+      "maskoff"
+    ],
+    "has_mask_motions": true
+  }
+]

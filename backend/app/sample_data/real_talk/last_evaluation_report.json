@@ -1,0 +1,61 @@
+{
+  "session_id": "095950fbdb",
+  "mode": "defense_hall",
+  "delivery_score": 94.4,
+  "content_score": 40.0,
+  "overall_score": 64.5,
+  "quadrant": "EMPTY_PITCH",
+  "quadrant_label": "Nguy cơ 'Chém gió' (Phong thái tốt nhưng Nội dung mỏng)",
+  "quadrant_summary": "Bạn nói trôi chảy và tự tin, nhưng tỷ lệ bằng chứng/số liệu thấp hoặc có mâu thuẫn với báo cáo.",
+  "evidence_to_claim_ratio": 0.0,
+  "claim_count": 0,
+  "evidence_count": 0,
+  "fluff_count": 0,
+  "contradiction_count": 0,
+  "total_wpm": 0.0,
+  "total_fillers": 0,
+  "audience_eye_contact_pct": 100.0,
+  "xai_timeline": [],
+  "claim_evidence_graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "defense_questions": [
+    {
+      "question_id": "q_1",
+      "judge_index": 0,
+      "judge_role": "Chủ tịch Hội đồng",
+      "question_text": "Bạn hãy tóm tắt đóng góp khoa học quan trọng nhất của đề tài trong 30 giây.",
+      "target_issue": "CORE_NOVELTY",
+      "audio_b64": null,
+      "use_browser_tts_fallback": false
+    },
+    {
+      "question_id": "q_2",
+      "judge_index": 1,
+      "judge_role": "Phản biện Kỹ thuật",
+      "question_text": "Kết quả thực nghiệm của mô hình đạt được trên tập dữ liệu nào và so sánh với baseline ra sao?",
+      "target_issue": "EXPERIMENTAL_EVIDENCE",
+      "audio_b64": null,
+      "use_browser_tts_fallback": false
+    },
+    {
+      "question_id": "q_3",
+      "judge_index": 2,
+      "judge_role": "Giám khảo Doanh nghiệp",
+      "question_text": "Chi phí triển khai thực tế và kế hoạch thu hút 100 người dùng đầu tiên của nhóm là gì?",
+      "target_issue": "BUSINESS_VIABILITY",
+      "audio_b64": null,
+      "use_browser_tts_fallback": false
+    }
+  ],
+  "channel_contributions": {
+    "prosody": 3.74,
+    "pacing": 0.0,
+    "gaze": 8.4,
+    "gesture": -1.2,
+    "slide_alignment": 7.2,
+    "fluency": 0.0
+  },
+  "full_transcript": ""
+}

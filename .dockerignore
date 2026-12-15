@@ -1,0 +1,13 @@
+backend/.venv
+backend/__pycache__
+backend/**/__pycache__
+backend/.pytest_cache
+frontend/node_modules
+frontend/dist
+unity-client/Library
+unity-client/Temp
+unity-client/Logs
+unity-client/obj
+.git
+*.mp4
+*.webm

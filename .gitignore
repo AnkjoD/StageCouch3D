@@ -1,0 +1,33 @@
+# Python & Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local Databases, Configs, Secrets & Logs
+*.db
+*.sqlite*
+backend/data/
+backend/static/voice_config.json
+.env
+.env.*
+*.log
+
+# Heavy Media, Voices & Final Submission Archives
+deliverables/
+*.webm
+*.wav
+*.mp3
+backend/static/voices/
+backend/voices/
+
+# OS Junk
+.DS_Store
+Thumbs.db

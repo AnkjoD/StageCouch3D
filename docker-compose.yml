@@ -1,0 +1,28 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: stagecoach-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - STAGECOACH_DB_PATH=/app/data/stagecoach.db
+      - STAGECOACH_WHISPER_MODEL=tiny
+    volumes:
+      - ./backend/data:/app/data
+      - ./backend/voices:/app/voices
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE: "/"
+    container_name: stagecoach-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped

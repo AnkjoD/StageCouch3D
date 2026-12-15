@@ -1,0 +1,38 @@
+{
+  "dataset": "Semi-Synthetic DSP-Grounded Benchmark (2,400 samples, 5-Fold Stratified CV)",
+  "ablation_study": [
+    {
+      "model": "Audio-Only (Prosody + WPM + Fluency)",
+      "macro_f1": 0.4789,
+      "std": 0.0135
+    },
+    {
+      "model": "Vision-Only (3D Gaze + Gesture Kinematics)",
+      "macro_f1": 0.4238,
+      "std": 0.008
+    },
+    {
+      "model": "Text/Slide-Only (Cross-Modal Alignment)",
+      "macro_f1": 0.4227,
+      "std": 0.0081
+    },
+    {
+      "model": "StageCoach Multimodal Fusion MLP (Ours)",
+      "macro_f1": 0.8775,
+      "std": 0.0139
+    }
+  ],
+  "regression_metrics": {
+    "mae": 0.0341,
+    "r2": 0.9315,
+    "conformal_q90": 0.0611,
+    "conformal_empirical_coverage_90": 0.8625
+  },
+  "citations": [
+    "Eyben et al. (2016) — The Geneva Minimalistic Acoustic Parameter Set (GeMAPS), IEEE Trans. Affective Computing",
+    "Novák-Tót, Niebuhr & Chen (2017) — A Gender Bias in the Acoustic-Melodic Features of Charismatic Speech?, Interspeech",
+    "Wadden et al. (2020) — Fact or Fiction: Verifying Scientific Claims (SciFact), EMNLP",
+    "Park et al. (2014) — Computational Analysis of Persuasiveness in Social Multimedia (POM), ACM ICMI",
+    "Ouyang et al. (2025) — CaseMaster: Oral Presentation Training with LLM Assistance, ACM CHI"
+  ]
+}

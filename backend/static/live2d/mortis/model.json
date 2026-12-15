@@ -1,0 +1,81 @@
+{
+  "version": "Sample 1.0.0",
+  "model": "mutsumi_other-25.moc",
+  "textures": [
+    "texture_00.png",
+    "texture_01.png"
+  ],
+  "motions": {
+    "idle": [
+      {
+        "file": "motions/idle01.mtn"
+      }
+    ],
+    "maskon_idle": [
+      {
+        "file": "motions/maskon_idle01.mtn"
+      }
+    ],
+    "smile": [
+      {
+        "file": "motions/smile01.mtn"
+      },
+      {
+        "file": "motions/smile02.mtn"
+      }
+    ],
+    "maskon_smile": [
+      {
+        "file": "motions/maskon_smile01.mtn"
+      }
+    ],
+    "angry": [
+      {
+        "file": "motions/angry01.mtn"
+      }
+    ],
+    "maskon_angry": [
+      {
+        "file": "motions/maskon_angry01.mtn"
+      }
+    ],
+    "sad": [
+      {
+        "file": "motions/sad01.mtn"
+      }
+    ],
+    "surprised": [
+      {
+        "file": "motions/surprised01.mtn"
+      }
+    ],
+    "bow": [
+      {
+        "file": "motions/bow.mtn"
+      }
+    ]
+  },
+  "expressions": [
+    {
+      "name": "default",
+      "file": "expressions/default.exp.json"
+    },
+    {
+      "name": "smile01",
+      "file": "expressions/smile01.exp.json"
+    },
+    {
+      "name": "angry01",
+      "file": "expressions/angry01.exp.json"
+    },
+    {
+      "name": "sad01",
+      "file": "expressions/sad01.exp.json"
+    },
+    {
+      "name": "surprised01",
+      "file": "expressions/surprised01.exp.json"
+    }
+  ],
+  "physics": "mutsumi_other-25.physics.json"
+}

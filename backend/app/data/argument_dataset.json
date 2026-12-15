@@ -1,0 +1,642 @@
+[
+  {
+    "text": "Hệ thống của nhóm giúp tự động hóa quy trình kiểm tra bài thuyết trình cho sinh viên.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Giải pháp mới mang lại hiệu quả cao trong việc phát hiện lỗi đọc vẹt slide.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Mô hình đề xuất cải thiện đáng kể tốc độ phản hồi so với phương pháp truyền thống.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Kiến trúc hợp nhất đa phương thức giúp đánh giá công bằng hơn giữa phong thái và nội dung.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Ứng dụng hỗ trợ người dùng nhận diện sớm các điểm yếu khi đứng trước hội đồng.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Phương pháp này giảm thiểu chi phí vận hành cho doanh nghiệp vừa và nhỏ.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Thuật toán đề xuất vượt qua các mô hình đơn kênh về độ ổn định.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Sản phẩm giúp sinh viên tự tin hơn khi bảo vệ khóa luận tốt nghiệp.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Cách tiếp cận mới giải quyết được bài toán thiếu dữ liệu gắn nhãn tiếng Việt.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Hệ thống có khả năng mở rộng linh hoạt sang nhiều lĩnh vực đào tạo khác nhau.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Mô hình học sâu của nhóm nhận diện chính xác hướng nhìn của người nói.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Giải pháp tiết kiệm thời gian chuẩn bị tài liệu cho giảng viên hướng dẫn.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Công cụ giúp phát hiện kịp thời các phát biểu mâu thuẫn với báo cáo gốc.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Việc chạy mô hình cục bộ giúp bảo vệ quyền riêng tư của tài liệu nghiên cứu.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Khung đánh giá hai trục phản ánh trung thực năng lực thuyết trình thực tế.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Kỹ thuật làm mượt tín hiệu giúp điểm số không bị dao động bất thường.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Hệ thống tự động gợi ý cách sửa lỗi cụ thể theo từng mốc thời gian.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Mô hình ngôn ngữ cục bộ tạo ra các câu hỏi phản biện sát với nội dung đề tài.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Cơ chế đối chiếu ngữ nghĩa giúp phân biệt người hiểu bài với người học thuộc lòng.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Giải pháp hoạt động ổn định ngay cả khi kết nối mạng không ổn định.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Phương pháp chuẩn hóa bán cung giúp chấm công bằng giữa giọng nam và giọng nữ.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Đồ thị luận điểm giúp hội đồng nhìn nhanh được độ chặt chẽ của bài nói.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Hệ thống tối ưu hóa điện năng tiêu thụ cho các tòa nhà văn phòng.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Nền tảng hỗ trợ bác sĩ sàng lọc sớm tổn thương phổi trên ảnh chụp.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Thuật toán mới nâng cao độ chính xác phát hiện bất thường chuỗi cung ứng.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Thiết kế giao diện 3D tăng mức độ tương tác và nhập vai khi luyện tập.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Our proposed fusion architecture significantly improves presentation scoring consistency.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "The system automates real-time feedback on eye contact and vocal prosody.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "This approach reduces inference latency while preserving high semantic accuracy.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Our method outperforms single-modality baselines on noisy classroom recordings.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Local LLM inference guarantees strict privacy for unpublished thesis manuscripts.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "The two-axis rubric clearly separates confident delivery from substantive content.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Counterfactual explanations help speakers understand exactly which channel hurt their score.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Our retrieval pipeline detects factual contradictions against the ground-truth report.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "The framework generalizes well across both technical defenses and startup pitches.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Semitone pitch normalization eliminates gender bias in vocal expressiveness scoring.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "The proposed model achieves strong robustness under limited GPU memory.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Visual layout analysis prevents false drift alerts on diagram-heavy slides.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Our defense grader effectively rejects off-topic answers that game keyword counts.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "The containerized deployment simplifies installation across heterogeneous lab machines.",
+    "label": "CLAIM"
+  },
+  {
+    "text": "Trên tập dữ liệu gồm 2,400 mẫu đo thực tế, mô hình đạt F1-score = 84.5%.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Thử nghiệm tại văn phòng giúp giảm 18% chi phí tiền điện hàng tháng.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Đánh giá trên 12,500 ảnh X-quang ngực cho thấy độ chính xác AUC đạt 91.2%.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Thời gian suy luận trung bình chỉ mất 45 ms cho mỗi khung hình.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Mạng Fusion MLP đạt MAE = 0.0369 và hệ số R2 = 0.855 trên tập kiểm thử.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Kiểm định Split Conformal đạt độ phủ thực tế 90.2% với bán kính sai số 0.0611.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Kết quả kiểm thử 28 kịch bản đạt tỷ lệ chính xác 89.3% với tổng thời gian 2.51 giây.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Trên bộ dữ liệu SciDuet gồm 6 bài báo ACL, hệ thống bắt đọc vẹt đạt 98.2%.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Tỷ lệ phân biệt đúng diễn giải tốt trên dữ liệu hội nghị thật đạt 95.2%.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Tốc độ nói trung bình đo được là 132 từ mỗi phút với chỉ 2 từ đệm.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Mức độ tương quan với điểm người chấm trong vòng hỏi đáp đạt Pearson r = 0.989.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Sai số trung bình khi chấm câu trả lời phản biện là 9.73 điểm trên thang 100.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Ma trận nhầm lẫn cho thấy 217 trên 240 mẫu nằm đúng đường chéo chính.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Gói thuê bao phần mềm được định giá 399,000 VND mỗi tháng cho doanh nghiệp nhỏ.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Tỷ lệ giao tiếp mắt với hội đồng trong suốt phiên trình bày đạt 82.5%.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Độ trùng lặp mặt chữ với Slide 4 đo bằng ROUGE-L lên tới 94%.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Sau khi áp dụng bộ lọc ngưỡng -42 dB, tỷ lệ ảo giác văn bản giảm xuống dưới 3%.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Bảng 2 cho thấy phương pháp đề xuất tăng thêm 12.4% độ chính xác so với baseline.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Hình 3 minh họa độ phủ báo cáo đạt 75.8% khi nói đúng đề tài.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Hệ thống tiêu thụ khoảng 3.4 GB VRAM khi chạy đồng thời Whisper và Qwen 4B.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Thử nghiệm trên 50 sinh viên cho thấy điểm phong thái tăng trung bình 14.5 điểm.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Độ trễ truyền gói âm thanh qua WebSocket duy trì ổn định dưới 120 ms.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Trong 60 giây trình bày, người nói đạt tỷ lệ ngắt nghỉ hợp lý 18%.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Báo cáo kỹ thuật ghi nhận độ chính xác kiểm thử đạt 86.4% trên tập chuẩn.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Cơ sở dữ liệu SQLite lưu trữ an toàn với hàm băm PBKDF2 gồm 120,000 vòng lặp.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Trên tập kiểm tra độc lập, độ chính xác phân loại đạt 90.4%.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Experiments on 2,400 real samples show an F1-score of 84.5% and 18% cost reduction.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "The Fusion MLP achieves MAE = 0.0369 and R2 = 0.855 across 5-fold cross-validation.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Split Conformal calibration yields 90.2% empirical coverage with radius q90 = 0.0611.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "On the SciDuet benchmark of 6 ACL papers, parrot detection reaches 98.2% accuracy.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Average inference latency is 45 ms per frame on an RTX 4060 Laptop GPU.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Defense answer grading correlates with human scores at Pearson r = 0.989.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Table 1 reports 217 out of 240 test cases classified on the main diagonal.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Evaluated on 12,500 chest X-ray images, the model obtains an AUC of 91.2%.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "The system processes all 6 pipeline stages in 2.51 seconds on CPU.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Figure 4 demonstrates a 12.4% Macro-F1 gain over the strongest single-channel baseline.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Applying the -42 dB silence gate cuts Whisper hallucination rate to 2.8%.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Report coverage reaches 75.8% on matched talks versus 14.5% on mismatched talks.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "The quantized 4B model occupies 3.4 GB of VRAM during live streaming.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Participants maintained audience eye contact for 82.5% of the 5-minute pitch.",
+    "label": "EVIDENCE"
+  },
+  {
+    "text": "Hệ thống của tụi em kết hợp AI, Deep Learning, Big Data, Blockchain và Cloud cực kỳ đột phá.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Giải pháp ứng dụng công nghệ 4.0 tiên tiến bậc nhất hiện nay để chuyển đổi số toàn diện.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Nền tảng tích hợp trí tuệ nhân tạo thế hệ mới mang tính cách mạng vượt trội.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Sản phẩm kết hợp đa nền tảng thông minh, tối ưu hóa mọi thứ một cách hoàn hảo.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Công nghệ lõi siêu việt giúp giải quyết triệt để mọi vấn đề của xã hội hiện đại.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Hệ sinh thái AI và IoT kết nối vạn vật tạo ra giá trị vô hạn cho tương lai.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Mô hình sử dụng thuật toán tối tân nhất thế giới với hiệu năng không đối thủ.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Đây là bước nhảy vọt mang tính lịch sử trong lĩnh vực chuyển đổi số giáo dục.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Giải pháp đám mây thông minh kết hợp dữ liệu lớn mang lại trải nghiệm tuyệt vời nhất.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Nhóm áp dụng chuỗi khối và học sâu để kiến tạo nền tảng đột phá toàn cầu.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Hệ thống vận hành trơn tru tuyệt đối và hoàn toàn không có bất kỳ khuyết điểm nào.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Công nghệ AI tự động hóa toàn phần giúp mọi doanh nghiệp thành công rực rỡ.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Nền tảng hội tụ tinh hoa của Machine Learning, Cloud Computing và Metaverse.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Sản phẩm mang tầm vóc quốc tế với khả năng thích ứng vô tận trong kỷ nguyên mới.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Giải pháp thông minh vượt mọi giới hạn, định hình lại tương lai ngành công nghệ.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Sự kết hợp hoàn mỹ giữa trí tuệ nhân tạo và dữ liệu lớn tạo nên sức mạnh phi thường.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Hệ thống của chúng em thực sự xuất sắc, nhanh nhất và tốt nhất từ trước đến nay.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Ứng dụng công nghệ tiên phong giúp tối ưu hóa toàn diện mọi quy trình vận hành.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Đây là giải pháp đột phá mang lại lợi ích khổng lồ cho tất cả mọi người.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Nền tảng AI thế hệ mới hoạt động mượt mà, ổn định và vượt trội hoàn toàn.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Tích hợp sâu sắc các công nghệ lõi như LLM, IoT và Big Data để dẫn đầu thị trường.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Sản phẩm mở ra kỷ nguyên mới với hiệu quả phi thường và tiềm năng vô tận.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Giải pháp toàn diện nhất giúp giải quyết mọi thách thức phức tạp chỉ trong tích tắc.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Công nghệ đỉnh cao mang lại sự hài lòng tuyệt đối cho mọi khách hàng.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Hệ thống thông minh bậc nhất, tự động làm hết mọi việc một cách kỳ diệu.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Định hướng phát triển bền vững dựa trên sức mạnh tổng hợp của AI và Cloud.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Our revolutionary platform combines AI, Deep Learning, Big Data, Blockchain, and Cloud seamlessly.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "This next-generation intelligent ecosystem delivers unprecedented disruptive value everywhere.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "We leverage cutting-edge 4.0 technologies to achieve total digital transformation.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Our state-of-the-art smart solution solves every challenge with perfection.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "By fusing IoT, Metaverse, and Cloud Computing, we unlock infinite possibilities.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "The system is the fastest, smartest, and most optimal tool ever created.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Our groundbreaking AI engine guarantees 100% perfection with zero limitations.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "This world-class innovation redefines the entire industry landscape overnight.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "We harness synergistic machine learning pipelines for limitless scalability.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Our visionary product brings massive, game-changing impact to all users.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "The platform integrates advanced LLMs and Big Data for magical automation.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "This superior architecture outperforms everything else in every possible way.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Our holistic smart framework empowers enterprises to dominate the future.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "It is a truly extraordinary, flawless, and revolutionary breakthrough.",
+    "label": "FLUFF"
+  },
+  {
+    "text": "Xin chào quý thầy cô trong hội đồng, hôm nay nhóm em xin phép được trình bày đồ án.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Bài thuyết trình của nhóm gồm năm phần chính như trên màn hình.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Tiếp theo, em xin chuyển sang phần thứ hai nói về bối cảnh bài toán.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Cảm ơn các bạn và quý thầy cô đã chú ý lắng nghe phần mở đầu.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Bây giờ mời thầy nhìn vào sơ đồ tổng quan ở trang slide tiếp theo.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Phần trình bày của bạn Nam đến đây là hết, em xin tiếp tục phần demo.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Dưới đây là danh sách các thành viên tham gia thực hiện đề tài này.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Trước khi đi vào chi tiết, chúng ta cùng xem qua mục lục của báo cáo.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Ở slide này, nhóm em liệt kê các công cụ đã sử dụng để lập trình.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Sau đây em xin phép mở trình duyệt để chạy thử nghiệm trực tiếp.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Trong quá trình thực hiện, nhóm đã tham khảo một số tài liệu liên quan.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Phần cuối cùng sẽ tóm tắt lại nội dung và lời cảm ơn.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Em xin nhường lời lại cho thành viên thứ hai trình bày phần kết quả.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Mọi câu hỏi của hội đồng nhóm xin phép được ghi nhận và trả lời sau.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Hôm nay thời tiết khá mát mẻ và buổi bảo vệ bắt đầu lúc tám giờ sáng.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Đây là cấu trúc thư mục mã nguồn của dự án trên máy tính cá nhân.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Chúng ta có thể thấy hai nút bấm điều khiển nằm ở góc dưới màn hình.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Tài liệu hướng dẫn cài đặt đã được đính kèm trong tệp nén nộp bài.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Slide tiếp theo sẽ giới thiệu sơ lược về giao diện người dùng.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Xin mời quý thầy cô xem qua đoạn video minh họa ngắn khoảng một phút.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Nhóm em thực hiện đề tài này tại khoa Công nghệ Thông tin.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Các bước cài đặt môi trường được thực hiện theo tài liệu chính thức.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Bây giờ em sẽ bấm nút bắt đầu để hệ thống thu âm từ micro.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Trên đây là toàn bộ nội dung mà nhóm đã chuẩn bị cho buổi hôm nay.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Em xin chân thành cảm ơn sự góp ý của hội đồng chấm thi.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Chúng ta cùng chuyển sang phần hỏi đáp phản biện ngay sau đây.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Good morning everyone, today our team is presenting our capstone project.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Our presentation is organized into five main sections as shown on the screen.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Next, I would like to move on to the second part covering the background.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Thank you very much for your attention during the introduction.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Now please take a look at the overview diagram on the following slide.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Here is the list of team members who contributed to this project.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Before going into details, let us briefly review the table of contents.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "On this slide, we list the programming frameworks used in the project.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "Now I will switch to the browser to run a live demonstration.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "The final section will summarize our work and acknowledgments.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "I will now hand over to my teammate to present the next part.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "This shows the folder structure of the source code on our laptop.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "A short one-minute demo video is included in the submission package.",
+    "label": "NEUTRAL"
+  },
+  {
+    "text": "We welcome any questions or feedback from the committee.",
+    "label": "NEUTRAL"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "train_sources": {
+    "pubmed_20k_rct_dev_sample": 3000,
+    "bilingual_vi_en_curated": 160
+  },
+  "unseen_public_test": {
+    "dataset": "PubMed_20k_RCT/test.txt",
+    "n_samples": 1200,
+    "classes": [
+      "CLAIM",
+      "EVIDENCE",
+      "NEUTRAL"
+    ]
+  },
+  "regex_baseline": {
+    "macro_f1": 0.4051,
+    "accuracy": 0.455
+  },
+  "minilm_classifier": {
+    "macro_f1": 0.7529,
+    "accuracy": 0.7525
+  },
+  "macro_f1_gain": 0.3478
+}
