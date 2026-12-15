@@ -6,9 +6,15 @@ import subprocess
 import threading
 from typing import Optional
 import wave
-import faiss
+try:
+    import faiss
+except ImportError:
+    faiss = None
 import numpy as np
-import pyworld
+try:
+    import pyworld
+except ImportError:
+    pyworld = None
 import torch
 import torch.nn.functional as F
 
@@ -148,6 +154,8 @@ class LocalRVCEngine:
         f0_up_key: int = 0,
         index_rate: float = 0.68,
     ) -> Optional[bytes]:
+        if faiss is None or pyworld is None:
+            return None
         bundle = self._get_character_model(char_key)
         if bundle is None:
             return None
