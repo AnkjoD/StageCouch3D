@@ -25,6 +25,7 @@ RUN pip install --upgrade pip && \
 COPY app ./app
 COPY data ./data
 COPY ml ./ml
+COPY models ./models
 COPY static ./static
 RUN mkdir -p /app/voices
 
