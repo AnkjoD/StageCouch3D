@@ -15,7 +15,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install system dependencies
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg libgl1 libglib2.0-0
       - name: Install Python dependencies
         working-directory: backend
         run: |
@@ -24,7 +24,7 @@ jobs:
       - name: Run backend test suite
         working-directory: backend
         env:
-          HF_HUB_OFFLINE: "1"
+          PYTHONPATH: "."
           STAGECOACH_ENABLE_NLI: "0"
         run: pytest tests/test_auth_db.py tests/test_pipeline.py -v
 
